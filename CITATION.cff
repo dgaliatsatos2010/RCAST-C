@@ -3,6 +3,8 @@ message: "If you use this software, please cite the versioned archived release w
 title: "RCAST-C: Hospital Risk Transfer and Exploratory Notification-Level Prediction"
 type: software
 version: 1.0.0
+doi: 10.5281/zenodo.24648192
+repository-code: "https://github.com/dgaliatsatos2010/RCAST-C"
 authors:
   - family-names: Galiatsatos
     given-names: Dimitrios

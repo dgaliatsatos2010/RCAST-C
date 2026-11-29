@@ -1,5 +1,9 @@
 # RCAST-C: hospital risk transfer and exploratory notification-level prediction
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24648192.svg)](https://doi.org/10.5281/zenodo.24648192)
+
+Archived research release: [v1.0.0](https://github.com/dgaliatsatos2010/RCAST-C/releases/tag/v1.0.0).
+
 Companion code and aggregate inputs for *Subpopulation-Specific Outcome Risk Across Hospitals: A 60-Centre RCAST-C Audit and Exploratory Patient-Level Prediction Study*.
 
 ## Reproduce the hospital-level evaluation
