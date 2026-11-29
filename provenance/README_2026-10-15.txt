@@ -1,0 +1,9 @@
+RCAST-C SIVEP + ElastiCNES frozen-code reproduction, 15 October 2026.
+PRIMARY (retrospectively reconstructed historical-intersection cohort): 60 CNES units / 46,513 complete notifications; held-out site count = 15.
+SENSITIVITY (at least one 05/07 registry snapshot): 62 CNES units / 47,223 notifications; held-out site count = 16.
+Frozen evaluator: frozen_RCAST-C_reference_source.zip -> frozen_v07/evaluate_rcast_v07.py.
+Example usage: python frozen_v07/evaluate_rcast_v07.py --aggregates 60_three_snapshots_site_stratum_aggregates.csv --out fresh_primary
+Primary results were regenerated twice and are byte-identical to the archived output; see 09_RERUN_EXACT_MATCH.json.
+CRITICAL: the v07_screening.json output contains inherited historical labels about eICU/hospital mortality that do NOT describe the SIVEP target. Actual target is EVOLUCAO 2 vs 1 in hospitalised COVID-classified surveillance notifications. Treat JSON protocol/outcome prose as LEGACY metadata, not as the current-study outcome definition.
+No patient-level records are in this ZIP. Source-file hashes refer to local captured copies in 08_Captured_Source_File_SHA256.json; source files should be acquired independently under official data custodians' permissions.
+The original 61-site/46,727-record reported subset was not reproducible and is not presented as current evidence. No externally certified clinical validation or claim of superior point prediction is made.

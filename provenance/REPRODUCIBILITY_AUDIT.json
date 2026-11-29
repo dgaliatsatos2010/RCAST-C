@@ -1,0 +1,85 @@
+{
+  "date": "2026-10-15",
+  "file_sha256": {
+    "2020": "4753b87341b50282cc2dda32adbb03dea868dc8e2dc884e4015e212d11e73068",
+    "2021": "9743a54396efd775b8e7b02fec4952f883fbdca7bffc9ef1d7b25d0126124091",
+    "2022": "b8099b513efc57d3bbe58f4d4f0efe38c61ff8b95659c209cc49baf5a2441970"
+  },
+  "raw_source_aggregate_sha256": "f0ac434907a396871dc25eb3637d56da508e02bf2d664f713a59c051a41c5d7e",
+  "ElastiCNES_snapshot_size": {
+    "2020": 659,
+    "2021": 675,
+    "2022": 688
+  },
+  "hospital_matched_by_year": {
+    "2020": 60,
+    "2021": 62,
+    "2022": 62
+  },
+  "strict_three_snapshot_codes": 60,
+  "union_codes": 62,
+  "strict_records": 46513,
+  "union_records": 47223,
+  "scores": {
+    "60_three_snapshots": {
+      "RCAST-C": {
+        "MAE_pp": 11.773683,
+        "mean_interval_width_pp": 89.348602,
+        "n_test": 15,
+        "coverage_n": 15,
+        "approvals": 0,
+        "false_approvals": 0,
+        "false_abstentions": 7
+      },
+      "Median": {
+        "MAE_pp": 11.773683,
+        "mean_interval_width_pp": 88.914976,
+        "n_test": 15,
+        "coverage_n": 15,
+        "approvals": 0,
+        "false_approvals": 0,
+        "false_abstentions": 7
+      },
+      "Pooled": {
+        "MAE_pp": 12.632288,
+        "mean_interval_width_pp": 89.460447,
+        "n_test": 15,
+        "coverage_n": 15,
+        "approvals": 0,
+        "false_approvals": 0,
+        "false_abstentions": 7
+      }
+    },
+    "62_at_least_one_snapshot": {
+      "RCAST-C": {
+        "MAE_pp": 11.802274,
+        "mean_interval_width_pp": 89.563814,
+        "n_test": 16,
+        "coverage_n": 16,
+        "approvals": 0,
+        "false_approvals": 0,
+        "false_abstentions": 8
+      },
+      "Median": {
+        "MAE_pp": 11.802274,
+        "mean_interval_width_pp": 89.148176,
+        "n_test": 16,
+        "coverage_n": 16,
+        "approvals": 0,
+        "false_approvals": 0,
+        "false_abstentions": 8
+      },
+      "Pooled": {
+        "MAE_pp": 12.481509,
+        "mean_interval_width_pp": 89.74141,
+        "n_test": 16,
+        "coverage_n": 16,
+        "approvals": 0,
+        "false_approvals": 0,
+        "false_abstentions": 8
+      }
+    }
+  },
+  "old_61_reproduced": false,
+  "status": "VERIFIED_2020_2022_OFFICIAL_TYPE; ORIGINAL_61_UNREPRODUCED; TWO_RETROSPECTIVE_RE-RUNS"
+}

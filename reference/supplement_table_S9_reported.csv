@@ -1,0 +1,5 @@
+Partition,Hospitals,Notifications,EVOLUCAO = 2
+Development,30,25552,9892
+Calibration,15,10753,3851
+Evaluation,15,10208,3218
+All,60,46513,16961

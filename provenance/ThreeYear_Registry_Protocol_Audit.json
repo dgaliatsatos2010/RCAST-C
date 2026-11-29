@@ -1,0 +1,124 @@
+{
+  "institutional_file_sha256": {
+    "202012": "4753b87341b50282cc2dda32adbb03dea868dc8e2dc884e4015e212d11e73068",
+    "202112": "9743a54396efd775b8e7b02fec4952f883fbdca7bffc9ef1d7b25d0126124091",
+    "202212": "b8099b513efc57d3bbe58f4d4f0efe38c61ff8b95659c209cc49baf5a2441970"
+  },
+  "aggregate_sha256": "f0ac434907a396871dc25eb3637d56da508e02bf2d664f713a59c051a41c5d7e",
+  "count_each_snapshot": {
+    "202012": 659,
+    "202112": 675,
+    "202212": 688
+  },
+  "match_each_year": {
+    "202012": 60,
+    "202112": 62,
+    "202212": 62
+  },
+  "all_three_hospital_codes": 60,
+  "at_least_one_hospital_codes": 62,
+  "60_three_snapshots": {
+    "n_sites": 60,
+    "n_records": 46513,
+    "aggregate_SHA256": "d6104b4789a2f507d65c66b4346e2dbc0b4971cd2eaa22b17145309a5dfb40cd",
+    "summary": {
+      "Pooled": {
+        "test_sites": "15",
+        "avg_absolute_error_pp": "12.63228778332738",
+        "coverage": "1.0",
+        "authorization": "0",
+        "false_authorizations": "0",
+        "false_abstentions": "7",
+        "loss_c3": "0.4666666666666667"
+      },
+      "Median": {
+        "test_sites": "15",
+        "avg_absolute_error_pp": "11.77368316336658",
+        "coverage": "1.0",
+        "authorization": "0",
+        "false_authorizations": "0",
+        "false_abstentions": "7",
+        "loss_c3": "0.4666666666666667"
+      },
+      "RCAST-C": {
+        "test_sites": "15",
+        "avg_absolute_error_pp": "11.77368316336658",
+        "coverage": "1.0",
+        "authorization": "0",
+        "false_authorizations": "0",
+        "false_abstentions": "7",
+        "loss_c3": "0.4666666666666667"
+      },
+      "Always abstain": {
+        "test_sites": "15",
+        "avg_absolute_error_pp": "",
+        "coverage": "",
+        "authorization": "0",
+        "false_authorizations": "0",
+        "false_abstentions": "7",
+        "loss_c3": "0.4666666666666667"
+      },
+      "Always accept (Median point)": {
+        "test_sites": "15",
+        "avg_absolute_error_pp": "",
+        "coverage": "",
+        "authorization": "15",
+        "false_authorizations": "8",
+        "false_abstentions": "0",
+        "loss_c3": "1.6"
+      }
+    }
+  },
+  "62_at_least_one_snapshot": {
+    "n_sites": 62,
+    "n_records": 47223,
+    "aggregate_SHA256": "6c1d45a5edd9f83ee00b9ba583399c21aa3bc605cf02125c944c3dfe9ae4f5cc",
+    "summary": {
+      "Pooled": {
+        "test_sites": "16",
+        "avg_absolute_error_pp": "12.48150884688743",
+        "coverage": "1.0",
+        "authorization": "0",
+        "false_authorizations": "0",
+        "false_abstentions": "8",
+        "loss_c3": "0.5"
+      },
+      "Median": {
+        "test_sites": "16",
+        "avg_absolute_error_pp": "11.802274412831046",
+        "coverage": "1.0",
+        "authorization": "0",
+        "false_authorizations": "0",
+        "false_abstentions": "8",
+        "loss_c3": "0.5"
+      },
+      "RCAST-C": {
+        "test_sites": "16",
+        "avg_absolute_error_pp": "11.802274412831046",
+        "coverage": "1.0",
+        "authorization": "0",
+        "false_authorizations": "0",
+        "false_abstentions": "8",
+        "loss_c3": "0.5"
+      },
+      "Always abstain": {
+        "test_sites": "16",
+        "avg_absolute_error_pp": "",
+        "coverage": "",
+        "authorization": "0",
+        "false_authorizations": "0",
+        "false_abstentions": "8",
+        "loss_c3": "0.5"
+      },
+      "Always accept (Median point)": {
+        "test_sites": "16",
+        "avg_absolute_error_pp": "",
+        "coverage": "",
+        "authorization": "16",
+        "false_authorizations": "8",
+        "false_abstentions": "0",
+        "loss_c3": "1.5"
+      }
+    }
+  }
+}

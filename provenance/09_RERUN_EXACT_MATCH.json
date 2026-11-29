@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-15",
+  "scope": "Byte-for-byte reproducibility of frozen evaluator output from saved hospital-stratum input aggregates; observational and conditional clinical claims not externally validated.",
+  "60_three_snapshots": {
+    "v07_summary_LOCAL.csv": {
+      "match": true,
+      "sha256": "1d9f8a8a9d3d114649d38c954d9a8f598be54eec7a9de0ca61533437553c0cf0"
+    },
+    "v07_test_results_LOCAL.csv": {
+      "match": true,
+      "sha256": "9eba2caf321f19fdbd5656b17acb3be46a439febaac0e1b5628c1d697751e4d9"
+    }
+  },
+  "62_at_least_one_snapshot": {
+    "v07_summary_LOCAL.csv": {
+      "match": true,
+      "sha256": "f736303b3c645237f45c0fb967613511c8cd1fb36c4022fc1d6003dd2e25a01b"
+    },
+    "v07_test_results_LOCAL.csv": {
+      "match": true,
+      "sha256": "a78ef2f0471afa9490f7abb1a89f72bddd926e33e596fab5cfca3dc9f5997f57"
+    }
+  }
+}

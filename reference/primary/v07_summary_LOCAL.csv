@@ -1,0 +1,6 @@
+authorization,avg_absolute_error_pp,coverage,false_abstentions,false_authorization_per_test_site,false_authorization_upper_95,false_authorizations,loss_c3,method,test_sites
+0,12.63228778332738,1.0,7,0.0,0.18103627252208462,0,0.4666666666666667,Pooled,15
+0,11.77368316336658,1.0,7,0.0,0.18103627252208462,0,0.4666666666666667,Median,15
+0,11.77368316336658,1.0,7,0.0,0.18103627252208462,0,0.4666666666666667,RCAST-C,15
+0,,,7,,,0,0.4666666666666667,Always abstain,15
+15,,,0,,,8,1.6,Always accept (Median point),15

@@ -1,0 +1,38 @@
+{
+  "SIVEP_CSV_captured_local_copies": {
+    "2020": {
+      "source_file_name": "sivep_gripe_2020.csv",
+      "bytes": 144389989,
+      "sha256": "83aa6fb0186159ded10316e91233567d2e6d92d80302ac51425726130f6f0128"
+    },
+    "2021": {
+      "source_file_name": "sivep_gripe_2021.csv",
+      "bytes": 172595106,
+      "sha256": "f404e9bdb80cecd0b8a7a5b8cc2a965a5861387b6227df14cfa7e8f353ce8637"
+    },
+    "2022": {
+      "source_file_name": "sivep_gripe_2022.csv",
+      "bytes": 49980303,
+      "sha256": "0d78ea377854ed4029133b1dae705b3fac3164834795568ea4550e5ef7ecf439"
+    }
+  },
+  "ElastiCNES_CSV_captured_local_copies": {
+    "2020": {
+      "source_file_name": "EXTRATO - ESTABELECIMENTOS + LEITOS(1).csv",
+      "bytes": 492270,
+      "sha256": "4753b87341b50282cc2dda32adbb03dea868dc8e2dc884e4015e212d11e73068"
+    },
+    "2021": {
+      "source_file_name": "EXTRATO - ESTABELECIMENTOS + LEITOS(2).csv",
+      "bytes": 504576,
+      "sha256": "9743a54396efd775b8e7b02fec4952f883fbdca7bffc9ef1d7b25d0126124091"
+    },
+    "2022": {
+      "source_file_name": "EXTRATO - ESTABELECIMENTOS + LEITOS.csv",
+      "bytes": 511401,
+      "sha256": "b8099b513efc57d3bbe58f4d4f0efe38c61ff8b95659c209cc49baf5a2441970"
+    }
+  },
+  "reanalysis_source": "SES-RJ three epidemiological-year source files and dated ElastiCNES 05/07 registry snapshots",
+  "caveat": "These fingerprints apply to uploaded captured files, not to an unchanging official download version. Retrospective cohort selection is not prospective preregistration."
+}

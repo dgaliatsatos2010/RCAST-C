@@ -1,0 +1,7 @@
+Method,AUROC,Brier,"Calibration difference, pp"
+Median source age–sex fraction,0.640,0.2040,+3.76
+Pooled source age–sex fraction,0.640,0.2060,+6.27
+Age–sex logistic (before recalibration),0.684,0.1999,+5.52
+Age–sex logistic (intercept recalibrated),0.684,0.1979,+3.21
+Age–sex + clinical logistic (before recalibration),0.714,0.1916,+4.19
+Age–sex + clinical logistic (intercept recalibrated),0.714,0.1905,+2.64

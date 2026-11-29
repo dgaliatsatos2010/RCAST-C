@@ -1,0 +1,8 @@
+PASS: dedup, cross-hospital exclusion and age >89 stratification
+PASS: 64 SYNTHETIC sites; fit 32, calibration 16, test 16
+PASS: perturbing all holdout outcomes does not alter predictions, intervals, or approvals
+PASS: 90% conformal finite-rank gate and insufficient-hospital protection
+PASS synthetic 64-site custodial split → seal → score
+PASS test labels absent from analyst composition file
+PASS holdout changes detected by fixed hash commitment
+NO REAL EXTERNAL EVIDENCE was generated

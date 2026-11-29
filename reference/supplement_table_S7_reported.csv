@@ -1,0 +1,5 @@
+Age–sex stratum,Test hospitals,Test records,Median MAE (pp),Pooled MAE (pp)
+Female <55,16,1636,12.79,13.59
+Female >=55,16,3331,13.70,13.80
+Male <55,16,2276,11.30,11.00
+Male >=55,16,3361,13.57,13.84

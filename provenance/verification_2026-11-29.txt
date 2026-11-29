@@ -1,0 +1,20 @@
+PASS primary v07_summary_LOCAL.csv 1d9f8a8a9d3d114649d38c954d9a8f598be54eec7a9de0ca61533437553c0cf0
+PASS primary v07_test_results_LOCAL.csv 9eba2caf321f19fdbd5656b17acb3be46a439febaac0e1b5628c1d697751e4d9
+PASS primary v07_screening.json cfed526f113b3f4c64d4ea79aa503b8f93e2b2384e15ca38b5bf4416f1fbddae
+PASS sensitivity v07_summary_LOCAL.csv f736303b3c645237f45c0fb967613511c8cd1fb36c4022fc1d6003dd2e25a01b
+PASS sensitivity v07_test_results_LOCAL.csv a78ef2f0471afa9490f7abb1a89f72bddd926e33e596fab5cfca3dc9f5997f57
+PASS sensitivity v07_screening.json 38252b40eaabaade6dbdc6cb01e2ba4df1dde164ba96c226ce64951f0b7c1e75
+PASS: all six archived outputs exactly reproduced; not independent clinical validation.
+
+PASS: dedup, cross-hospital exclusion and age >89 stratification
+PASS: 64 SYNTHETIC sites; fit 32, calibration 16, test 16
+PASS: perturbing all holdout outcomes does not alter predictions, intervals, or approvals
+PASS: 90% conformal finite-rank gate and insufficient-hospital protection
+
+PASS synthetic 64-site custodial split → seal → score
+PASS test labels absent from analyst composition file
+PASS holdout changes detected by fixed hash commitment
+NO REAL EXTERNAL EVIDENCE was generated
+
+Patient scripts syntax checked; not rerun without raw extracts.
+Python 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
