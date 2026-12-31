@@ -1,0 +1,37 @@
+# Only an explicit manual dispatch or a change to the dedicated trigger publishes.
+name: Publish rcast-c 1.0.0 to PyPI
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - pypi-release/publish-trigger.txt
+
+permissions: {}
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - name: Check out approved release
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Verify the two frozen distribution files
+        shell: bash
+        working-directory: pypi-release/1.0.0
+        run: |
+          set -euo pipefail
+          test -f dist/rcast_c-1.0.0-py3-none-any.whl
+          test -f dist/rcast_c-1.0.0.tar.gz
+          test "$(find dist -maxdepth 1 -type f | wc -l)" -eq 2
+          sha256sum --strict -c SHA256SUMS.txt
+      - name: Publish using PyPI Trusted Publishing
+        uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086
+        with:
+          packages-dir: pypi-release/1.0.0/dist/
